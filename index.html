@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kevin 創作誌 — 跨領域創作空間與作品集</title>
+  <meta name="description" content="Kevin 的個人綜合創作空間與作品集，記錄文字寫作、聲音與影音、視覺設計以及 AI 工具實驗的演進歷程。">
+  <meta property="og:title" content="Kevin 創作誌 — 跨領域創作空間與作品集">
+  <meta property="og:description" content="記錄跨領域創作的靈感、實驗與公開精選作品。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kevinlo580315-tw.github.io/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="masthead">
+      <div class="container masthead-inner">
+        <a href="#top" class="brand" aria-label="回到首頁">
+          <span class="brand-name">Kevin 創作誌</span>
+          <span class="brand-sub">Creative Archive</span>
+        </a>
+        <nav class="nav-group" aria-label="主要導覽">
+          <ul class="nav-links">
+            <li><a href="#works">創作精選</a></li>
+            <li><a href="#journal">創作日誌</a></li>
+            <li><a href="#about">關於空間</a></li>
+          </ul>
+          <button id="theme-toggle" class="theme-toggle" type="button" aria-label="切換深淺色主題">
+            <span id="theme-label">夜間模式</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="container hero-grid">
+          <div>
+            <p class="hero-kicker">Multidisciplinary Studio · Est. 2026</p>
+            <h1 id="hero-heading" class="hero-title">把每一次靈感與實驗，整理成看得見的創作軌跡。</h1>
+            <p class="hero-lead">
+              你好，我是 Kevin。這裡是我的公開創作空間，收錄跨越文字寫作、聲音與影音、視覺設計以及 AI 工具實驗的精選作品與思考紀錄。
+            </p>
+            <div class="hero-actions">
+              <a href="#works" class="btn btn-primary">瀏覽創作精選</a>
+              <a href="#journal" class="btn btn-ghost">閱讀創作日誌</a>
+            </div>
+          </div>
+          <figure class="hero-artwork">
+            <div class="artwork-frame">
+              <img src="./assets/studio-hero.jpg" alt="代表文字、聲音波形與視覺設計的溫潤紙本拼貼插畫" loading="eager">
+            </div>
+            <figcaption class="artwork-caption">
+              <span>No. 00 — Studio Archive</span>
+              <span>Writing · Sound · Visual · Tech</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="works" class="section" aria-labelledby="works-heading">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-label">Selected Works &amp; Notes</p>
+              <h2 id="works-heading" class="section-title">創作精選</h2>
+            </div>
+          </div>
+
+          <div class="controls-bar">
+            <div class="filter-tabs" role="group" aria-label="依創作類型篩選">
+              <button class="filter-tab" type="button" data-filter="all" aria-pressed="true">全部</button>
+              <button class="filter-tab" type="button" data-filter="writing" aria-pressed="false">文字寫作</button>
+              <button class="filter-tab" type="button" data-filter="audio-video" aria-pressed="false">聲音與影音</button>
+              <button class="filter-tab" type="button" data-filter="visual" aria-pressed="false">視覺設計</button>
+              <button class="filter-tab" type="button" data-filter="tech" aria-pressed="false">AI 與技術</button>
+            </div>
+            <div class="search-box">
+              <input id="search-input" class="search-input" type="search" placeholder="搜尋標題、關鍵字或標籤…" aria-label="搜尋作品與文章">
+            </div>
+          </div>
+
+          <div id="works-grid" class="works-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section id="journal" class="section" aria-labelledby="journal-heading">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-label">Chronological Index</p>
+              <h2 id="journal-heading" class="section-title">創作日誌與紀錄</h2>
+            </div>
+          </div>
+          <div id="log-list" class="log-list" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section id="about" class="section" aria-labelledby="about-heading">
+        <div class="container about-grid">
+          <div class="about-prose">
+            <p class="section-label">About This Space</p>
+            <h2 id="about-heading" class="section-title" style="margin-bottom: 1.2rem;">關於這個創作空間</h2>
+            <p>
+              這個網站直接託管於 GitHub Pages，與我的私人創作記錄庫分工合作：日常的靈感碎片、未成形草稿與踩坑紀錄都會先保存在私人的工作台裡；當一件作品或一篇筆記整理成熟、適合對外分享時，就會發佈到這裡。
+            </p>
+            <p>
+              所有文章都以純文字 Markdown 撰寫與版本控管，不依賴複雜的平台演算法，讓每一段創作思考都能長期累積、自由延伸。
+            </p>
+          </div>
+          <aside class="studio-index" aria-label="四大創作領域">
+            <h3>綜合創作領域</h3>
+            <ul class="discipline-list">
+              <li>
+                <span class="discipline-num">01</span>
+                <div>
+                  <strong>文字與思考筆記</strong>
+                  <span>隨筆、專題文章、腳本大綱與跨領域整理</span>
+                </div>
+              </li>
+              <li>
+                <span class="discipline-num">02</span>
+                <div>
+                  <strong>聲音與影音實驗</strong>
+                  <span>台灣在地語音合成（TTS）、有聲內容與敘事節奏</span>
+                </div>
+              </li>
+              <li>
+                <span class="discipline-num">03</span>
+                <div>
+                  <strong>視覺與版面呈現</strong>
+                  <span>靜態網頁、視覺企劃、閱讀體驗與風格探索</span>
+                </div>
+              </li>
+              <li>
+                <span class="discipline-num">04</span>
+                <div>
+                  <strong>AI 與工具工作流</strong>
+                  <span>讓創作過程更順手的本地模型與自動化工具</span>
+                </div>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© 2026 Kevin · 以 GitHub 與 Markdown 打造的個人創作誌</span>
+        <div class="footer-links">
+          <a href="https://github.com/kevinlo580315-tw" target="_blank" rel="noopener noreferrer">GitHub 個人主頁</a>
+          <a href="https://github.com/kevinlo580315-tw/kevinlo580315-tw.github.io" target="_blank" rel="noopener noreferrer">網站原始碼</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Editorial Markdown Reader Modal -->
+  <div id="reader-backdrop" class="reader-backdrop" role="dialog" aria-modal="true" aria-labelledby="reader-meta-label" hidden>
+    <article class="reader-sheet">
+      <div class="reader-topbar">
+        <span id="reader-meta-label" class="reader-meta">閱讀模式</span>
+        <button id="reader-close" class="reader-close" type="button" aria-label="關閉閱讀視窗">關閉 (Esc)</button>
+      </div>
+      <div id="reader-body" class="reader-body"></div>
+    </article>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

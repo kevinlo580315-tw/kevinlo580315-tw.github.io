@@ -1,0 +1,37 @@
+{
+  "entries": [
+    {
+      "slug": "welcome-to-creative-space",
+      "title": "為什麼選擇 GitHub 作為我的綜合創作記錄空間",
+      "date": "2026-12-22",
+      "category": "writing",
+      "featured": true,
+      "readTime": "3 分鐘閱讀",
+      "tags": ["工作流", "數位花園", "GitHub"],
+      "summary": "把私人創作日誌、個人主頁與公開作品集串聯在一起，建立一套不受平台限制、能長期累積的創作系統。",
+      "file": "./posts/welcome-to-creative-space.md"
+    },
+    {
+      "slug": "taiwan-mandarin-tts-notes",
+      "title": "本地端台灣國語語音實驗筆記：從自然節奏到創作應用",
+      "date": "2026-12-22",
+      "category": "audio-video",
+      "featured": true,
+      "readTime": "3 分鐘閱讀",
+      "tags": ["TTS", "聲音創作", "AI"],
+      "summary": "探索 48 kHz 本地端語音合成在口播、故事朗讀與影音創作中的可能性，以及我如何記錄每一次調校實驗。",
+      "file": "./posts/taiwan-mandarin-tts-notes.md"
+    },
+    {
+      "slug": "how-to-publish-here",
+      "title": "30 秒發佈新作品：這個個人創作網站的維護筆記",
+      "date": "2026-12-22",
+      "category": "tech",
+      "featured": true,
+      "readTime": "2 分鐘閱讀",
+      "tags": ["Markdown", "GitHub Pages", "指南"],
+      "summary": "不需要複雜的建置工具，只要新增一篇 Markdown 並更新索引清單，就能把創作同步發佈到這個網站。",
+      "file": "./posts/how-to-publish-here.md"
+    }
+  ]
+}
